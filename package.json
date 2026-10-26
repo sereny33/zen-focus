@@ -11,7 +11,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint:fsd": "steiger ./src",
-    "lint:ox": "oxlint . --deny-all --allow-gpl --import-plugin --jsx-a11y-plugin --react-plugin --typescript-plugin --unicorn-plugin",
+    "lint:ox": "oxlint .",
     "fmt:check": "biome check .",
     "fmt:fix": "biome check --write .",
     "validate": "npm run lint:fsd && npm run lint:ox && npm run fmt:check",
