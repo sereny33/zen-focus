@@ -6,5 +6,5 @@ export function Home() {
         Edit <code>src/routes/index.tsx</code> to get started.
       </p>
     </div>
-  )
+  );
 }
