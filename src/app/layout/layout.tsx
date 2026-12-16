@@ -1,18 +1,12 @@
-import { SidebarProvider, SidebarTrigger } from '#/shared/ui/sidebar.tsx';
+import { Footer } from '#/widgets/footer';
 import { Header } from '#/widgets/header';
-import { AppSidebar } from '#/widgets/sidebar';
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <>
+    <div className="flex min-h-screen flex-col">
       <Header />
-      <SidebarProvider>
-        <main className="flex justify-between ">
-          <AppSidebar />
-          <SidebarTrigger className=" absolute right-0" />
-          {children}
-        </main>
-      </SidebarProvider>
-    </>
+      {children}
+      <Footer />
+    </div>
   );
 }
