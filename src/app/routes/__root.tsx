@@ -2,6 +2,8 @@ import { TanStackDevtools } from '@tanstack/react-devtools';
 import { createRootRoute, Outlet } from '@tanstack/react-router';
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
 
+import Layout from '../layout/layout';
+
 import '../styles/index.css';
 
 export const Route = createRootRoute({
@@ -10,7 +12,7 @@ export const Route = createRootRoute({
 
 function RootComponent() {
   return (
-    <>
+    <Layout>
       <Outlet />
       <TanStackDevtools
         config={{
@@ -23,6 +25,6 @@ function RootComponent() {
           },
         ]}
       />
-    </>
+    </Layout>
   );
 }
