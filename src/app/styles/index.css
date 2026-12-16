@@ -9,48 +9,65 @@
 @theme {
   --color-background: oklch(0.145 0 0);
   --color-foreground: oklch(0.985 0 0);
-
   --color-card: oklch(0.205 0 0);
   --color-card-foreground: oklch(0.985 0 0);
-
   --color-popover: oklch(0.205 0 0);
   --color-popover-foreground: oklch(0.985 0 0);
-
   --color-primary: oklch(0.922 0 0);
   --color-primary-foreground: oklch(0.205 0 0);
-
   --color-secondary: oklch(0.269 0 0);
   --color-secondary-foreground: oklch(0.985 0 0);
-
   --color-muted: oklch(0.269 0 0);
   --color-muted-foreground: oklch(0.708 0 0);
-
   --color-accent: oklch(0.269 0 0);
   --color-accent-foreground: oklch(0.985 0 0);
-
   --color-destructive: oklch(0.704 0.191 22.216);
-
   --color-border: oklch(1 0 0 / 10%);
   --color-input: oklch(1 0 0 / 15%);
   --color-ring: oklch(0.556 0 0);
-
   --radius-lg: 0.625rem;
   --radius-md: calc(0.625rem - 2px);
   --radius-sm: calc(0.625rem - 4px);
+
+
+  --text-2xs: 0.6rem;      /* 12px — бейджи, Eyebrow, статусы */
+  --text-2xs--line-height: 0.8rem;      /* 12px — бейджи, Eyebrow, статусы */
+  --text-xs: 0.75rem;      /* 12px — бейджи, Eyebrow, статусы */
+  --text-xs--line-height: 1rem;
+
+  --text-sm: 0.875rem;     /* 14px — вторичный текст, жанр, теги микса */
+  --text-sm--line-height: 1.25rem;
+
+  --text-base: 1rem;       /* 16px — основной текст, подзаголовок Hero */
+  --text-base--line-height: 1.5rem;
+
+  --text-lg: 1.125rem;     /* 18px */
+  --text-lg--line-height: 1.75rem;
+
+  --text-xl: 1.25rem;      /* 20px */
+  --text-xl--line-height: 1.75rem;
+
+  --text-2xl: 1.5rem;      /* 24px — название текущей станции (h2) */
+  --text-2xl--line-height: 2rem;
+
+  --text-3xl: 1.875rem;    /* 30px — h1 на мобильных */
+  --text-3xl--line-height: 2.25rem;
+
+  --text-4xl: 2.25rem;     /* 36px — h1 на десктопе */
+  --text-4xl--line-height: 2.5rem;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
+
   html {
-    @apply font-mono;
+    @apply min-w-[320px] scroll-smooth font-heading;
+  }
+
+  body {
+    @apply m-0 min-h-screen min-w-[320px] bg-[#f7f7f3] font-heading text-[#252a25] antialiased;
   }
 }
 
@@ -80,13 +97,19 @@
   --chart-5: oklch(0.263 0.024 320.12);
   --radius: 0.45rem;
   --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0.008 326);
+  --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.212 0.019 322.12);
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: oklch(0.96 0.003 325.6);
   --sidebar-accent-foreground: oklch(0.212 0.019 322.12);
   --sidebar-border: oklch(0.922 0.005 325.62);
   --sidebar-ring: oklch(0.711 0.019 323.02);
+  --surface-page: #f7f7f3;
+  --ink-primary: #252a25;
+  --olive-muted: #859070;
+  --olive-subtle: #858b80;
+  --olive-tint: #f2f5eb;
+  --olive-accent: #73894e;
 }
 
 .dark {
@@ -121,6 +144,12 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.542 0.034 322.5);
+  --surface-page: oklch(0.145 0.008 326);
+  --ink-primary: oklch(0.985 0 0);
+  --olive-muted: #9aa684;
+  --olive-subtle: #9ba196;
+  --olive-tint: #23291d;
+  --olive-accent: #8fa863;
 }
 
 @theme inline {
@@ -164,4 +193,10 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-surface-page: var(--surface-page);
+  --color-ink-primary: var(--ink-primary);
+  --color-olive-muted: var(--olive-muted);
+  --color-olive-subtle: var(--olive-subtle);
+  --color-olive-tint: var(--olive-tint);
+  --color-olive-accent: var(--olive-accent);
 }
